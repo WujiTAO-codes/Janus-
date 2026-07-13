@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# janus snapshot exports (user-generated, not source)
+janus_snapshot.json
+janus_snapshot.csv
+*.snapshot.json
+*.snapshot.csv
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS clutter
+.DS_Store
+Thumbs.db
+
+# Packaging
+build/
+dist/
+*.egg-info/
